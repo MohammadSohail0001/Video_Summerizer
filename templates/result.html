@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results | Video Summarizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1>Summary Results</h1>
+            <p>Here's your video analysis</p>
+        </div>
+
+        <div class="results-section">
+            <div class="summary-box">
+                <h3>Text Summary</h3>
+                <p>{{ summary }}</p>
+            </div>
+
+            <h3>Audio Summary</h3>
+            <audio controls class="audio-player">
+                <source src="{{ url_for('static', filename='summary.mp3') }}" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="download-buttons">
+                <a href="{{ url_for('static', filename='summary.pdf') }}" class="download-btn" download>
+                    Download PDF
+                </a>
+                <a href="{{ url_for('download_file', filename=video_path) }}" class="download-btn">
+                    Download Video
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
