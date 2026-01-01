@@ -1,0 +1,6 @@
+Flask
+gunicorn
+assemblyai
+gTTS
+python-dotenv
+fpdf
