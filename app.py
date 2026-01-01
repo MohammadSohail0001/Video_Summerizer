@@ -22,10 +22,12 @@ os.makedirs(STATIC_FOLDER, exist_ok=True)
 
 # AssemblyAI API Key
 ASSEMBLYAI_API_KEY = os.getenv("ac4679f4f1e84076ab4779debd32072a")
+
 if not ASSEMBLYAI_API_KEY:
     raise ValueError("ac4679f4f1e84076ab4779debd32072a")
 
 aai.settings.api_key = ASSEMBLYAI_API_KEY
+
 
 # Supported languages
 SUPPORTED_LANGUAGES = {
