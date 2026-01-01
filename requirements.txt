@@ -4,4 +4,3 @@ assemblyai
 gTTS
 python-dotenv
 fpdf
-reportlab
