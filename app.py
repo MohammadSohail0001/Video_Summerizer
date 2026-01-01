@@ -21,12 +21,13 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 os.makedirs(STATIC_FOLDER, exist_ok=True)
 
 # AssemblyAI API Key
-ASSEMBLYAI_API_KEY = os.getenv("ac4679f4f1e84076ab4779debd32072a")
+ASSEMBLYAI_API_KEY = os.getenv("ASSEMBLYAI_API_KEY")
 
 if not ASSEMBLYAI_API_KEY:
-    raise ValueError("ac4679f4f1e84076ab4779debd32072a")
+    raise ValueError("ASSEMBLYAI_API_KEY not set")
 
 aai.settings.api_key = ASSEMBLYAI_API_KEY
+
 
 
 # Supported languages
